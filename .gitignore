@@ -1,0 +1,4 @@
+# Local scratch / env files (OCI state lives outside the repo in ~/.oci-dev-vps/state.json)
+scripts/.oci-vps-state.json
+*.local.json
+.env
